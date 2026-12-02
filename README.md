@@ -35,12 +35,6 @@ Merhaba, ben Muhammed Esat  COŞAN
 - **Adli bilişim araçları:** Oxygen Forensic-Cellebrite Ufed - Axiom - MobilEDİT - FTK İmager - XRY Mobil - MD next Mobil 
 - **Analiz ve görselleştirme:** Magner DVR -Amped Five - Yapay Zeka Ses ve Görüntü 
 
-<!--
-
-
-
-
----
 
 ## Gizlilik
 
