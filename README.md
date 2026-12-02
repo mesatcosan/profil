@@ -11,7 +11,7 @@ Merhaba, ben Muhammed Esat  COŞAN
 7 yıldır adli bilişim alanında çalışıyorum. Mobil cihazlardan veri elde etme ve inceleme, HTS (Historical Traffic Search) / Tüm veri depo kayıtlarının analizini yaparak rapor sunumu yapıyorum
 
 - Mobil cihaz veri çıkarımı ve artefakt analizi
-- HTS/CDR analizi: iletişim, baz istasyonu ve konum analizi
+- HTS/Mobil Cihaz/Veri Depoları/Log Kayıt analizi
 - Analiz sürecini kolaylaştıran yazılım ve otomasyon araçları geliştiriyorum
 - Delil bütünlüğünü bozmadan anlaşılır raporlar hazırlıyorum
 - Emniyet Genel Müdürlüğü personeli olarak görev yapıyorum ve projelerimden başkalarınında faydalanması için buradan paylaşıyorum.
@@ -39,13 +39,6 @@ Merhaba, ben Muhammed Esat  COŞAN
 
 
 
-## GitHub İstatistikleri
-
-<!-- İsterseniz yorum işaretlerini kaldırıp KULLANICI_ADI kısmını kendi kullanıcı adınızla değiştirin -->
-<!--
-![İstatistikler](https://github-readme-stats.vercel.app/api?username=esatcosan&show_icons=true)
-![En çok kullanılan diller](https://github-readme-stats.vercel.app/api/top-langs/?username=esatcosan&layout=compact)
--->
 
 ---
 
