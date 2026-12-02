@@ -3,8 +3,6 @@ Merhaba, ben Muhammed Esat  COŞAN 👋
  
 ### Adli Bilişim Uzmanı · Mobil Cihaz İncelemesi · HTS/CDR Analizi · Yazılım Geliştirici
  
-*Dijital delilleri güvenilir, doğrulanabilir ve anlaşılır hale getiriyorum.*
- 
 </div>
 ---
  
