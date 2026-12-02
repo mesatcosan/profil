@@ -8,7 +8,7 @@ Merhaba, ben Muhammed Esat  COŞAN
 
 ## Hakkımda
 
-7 yıldır adli bilişim alanında çalışıyorum.  Mobil cihazlardan veri elde etme ve inceleme, HTS (Historical Traffic Search) / Tüm veri depo kayıtlarının analizini yaparak rapor sunumu yapıyorum
+7 yıldır adli bilişim alanında çalışıyorum.Mobil cihazlardan veri elde etme ve inceleme, HTS (Historical Traffic Search) / Tüm veri depo kayıtlarının analizini yaparak rapor sunumu yapıyorum
 
 - Mobil cihaz veri çıkarımı ve artefakt analizi
 - HTS/Mobil Cihaz/Veri Depoları/Log Kayıt analizi
