@@ -16,7 +16,7 @@ Merhaba, ben Muhammed Esat  COŞAN 👋
 - 📡 HTS/CDR analizi: iletişim, baz istasyonu ve konum analizi
 - ⚙️ Analiz süreçlerini hızlandıran yazılım ve otomasyon çözümleri
 - 📝 Delil bütünlüğünü koruyan, anlaşılır raporlama
-Emniyet Genel Müdürlüğü personeli olarak görev yapıyorum ve projelerimden başkalarınında faydalanması için buradan paylaşıyorum.
+- Emniyet Genel Müdürlüğü personeli olarak görev yapıyorum ve projelerimden başkalarınında faydalanması için buradan paylaşıyorum.
  
 ---
  
@@ -36,12 +36,9 @@ Emniyet Genel Müdürlüğü personeli olarak görev yapıyorum ve projelerimden
  
 - **Adli bilişim araçları:** Oxygen Forensic-Cellebrite Ufed - Axiom - MobilEDİT - FTK İmager - XRY Mobil - MD next Mobil 
 - **Analiz ve görselleştirme:** Magner DVR -Amped Five - Yapay Zeka Ses ve Görüntü 
-- **Programlama dilleri:** ${\color{red}\text{Kullandığınız dilleri yazın}}$
+
 <!--
-Rozet eklemek isterseniz örnek (Python için):
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
--->
- 
+
 
  
 ## 📈 GitHub İstatistikleri
